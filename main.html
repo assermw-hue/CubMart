@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CubMart</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+    <nav class="navbar navbar-expand-lg navbar-light bg-light border-bottom">
+        <div class="container">
+            <a class="navbar-brand fw-bold text-primary" href="#">CUBMART</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#top">Home</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#catalog" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Shop
+                        </a>
+                        <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                            <li><a class="dropdown-item" href="#electronics">Electronics</a></li>
+                            <li><a class="dropdown-item" href="#fashion">Fashion</a></li>
+                            <li><a class="dropdown-item" href="#home-living">Home &amp; Living</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#sale">Deals</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">About Us</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section class="container my-5 py-4 hero-section">
+        <div class="row align-items-center">
+            <div class="col-md-6 mb-4 mb-md-0">
+                <h1 class="display-4 fw-bold">Everything you need <span class="text-primary">IN ONE PLACE</span></h1>
+                <p class="text-muted lead">
+                    Explore our latest products, trending pieces, and everyday essentials curated just for you.
+                </p>
+                <div class="d-flex gap-2 hero-buttons">
+                    <a href="#catalog" class="btn btn-primary">Explore Products</a>
+                    <a href="#product-spotlight" class="btn btn-outline-secondary">Trending Now</a>
+                </div>
+            </div>
+            <div class="col-md-6 text-center">
+                <div class="hero-logo-box">
+                    <span class="logo-top">CUB</span>
+                    <span class="logo-bottom">MART</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <div class="container">
+            <h2 class="text-center mb-4 why-shop-heading">Why Shop With Us</h2>
+            <div class="row g-4 text-center">
+                <div class="col-6 col-lg-3">
+                    <div class="bg-white p-4 rounded border why-shop-card">
+                        <h4 class="fw-bold">Fast Shipping</h4>
+                        <p class="text-muted mb-0">Get your orders delivered quickly in 3-5 business days right to your door.</p>
+                    </div>
+                </div>
+                <div class="col-6 col-lg-3">
+                    <div class="bg-white p-4 rounded border why-shop-card">
+                        <h4 class="fw-bold">Secure Checkouts</h4>
+                        <p class="text-muted mb-0">Your payment information is protected with industry-leading security measures.</p>
+                    </div>
+                </div>
+                <div class="col-6 col-lg-3">
+                    <div class="bg-white p-4 rounded border why-shop-card">
+                        <h4 class="fw-bold">Quality Guarantee</h4>
+                        <p class="text-muted mb-0">We have a strict quality control process to ensure you receive only the best.</p>
+                    </div>
+                </div>
+                <div class="col-6 col-lg-3">
+                    <div class="bg-white p-4 rounded border why-shop-card">
+                        <h4 class="fw-bold">24/7 Support</h4>
+                        <p class="text-muted mb-0">Our customer service team is available around the clock to assist you with any questions or concerns.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="container my-4">
+        <div class="category-strip" aria-label="Category navigation">
+            <a href="#electronics" class="category-pill">Electronics</a>
+            <a href="#fashion" class="category-pill">Fashion</a>
+            <a href="#home-living" class="category-pill">Home &amp; Living</a>
+            <a href="#accessories" class="category-pill">Accessories</a>
+            <a href="#sale" class="category-pill">Sale</a>
+        </div>
+    </section>
+
+    <section id="catalog" class="container my-5">
+        <div id="electronics" class="category-section mb-5">
+            <h3 class="section-title">Electronics</h3>
+            <div class="product-grid">
+                <article class="product-card">
+                    <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=800&q=80" alt="Wireless Headphones">
+                    <div class="product-card-body">
+                        <span class="badge badge-new">New</span>
+                        <h4 class="product-name"><a href="#headphones-spotlight">Wireless Headphones</a></h4>
+                        <div class="product-price-row">
+                            <p class="product-price">450 EGP</p>
+                            <button class="btn btn-outline-primary btn-sm">Add to Cart</button>
+                        </div>
+                    </div>
+                </article>
+                <article class="product-card">
+                    <img src="https://images.unsplash.com/photo-1546868871-7041f2a55e12?auto=format&fit=crop&w=800&q=80" alt="Smart Watch">
+                    <div class="product-card-body">
+                        <span class="badge badge-bestseller">Best Seller</span>
+                        <h4 class="product-name"><a href="#watch-spotlight">Smart Watch</a></h4>
+                        <div class="product-price-row">
+                            <p class="product-price">950 EGP</p>
+                            <button class="btn btn-outline-primary btn-sm">Add to Cart</button>
+                        </div>
+                    </div>
+                </article>
+                <article class="product-card">
+                    <img src="https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?auto=format&fit=crop&w=800&q=80" alt="Portable Speaker">
+                    <div class="product-card-body">
+                        <span class="badge badge-sale">Sale -20%</span>
+                        <h4 class="product-name"><a href="#speaker-spotlight">Portable Speaker</a></h4>
+                        <div class="product-price-row">
+                            <p class="product-price">380 EGP</p>
+                            <button class="btn btn-outline-primary btn-sm">Add to Cart</button>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+
+        <div id="fashion" class="category-section mb-5">
+            <h3 class="section-title">Fashion</h3>
+            <div class="product-grid">
+                <article class="product-card">
+                    <img src="https://se.benetton.com/cdn/shop/files/XEKQP5mQRs-vTkGF3HZfKA.jpg?v=1780672242&width=2496" alt="Denim Jacket">
+                    <div class="product-card-body">
+                        <span class="badge badge-new">New</span>
+                        <h4 class="product-name"><a href="#jacket-spotlight">Denim Jacket</a></h4>
+                        <div class="product-price-row">
+                            <p class="product-price">600 EGP</p>
+                            <button class="btn btn-outline-primary btn-sm">Add to Cart</button>
+                        </div>
+                    </div>
+                </article>
+                <article class="product-card">
+                    <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=800&q=80" alt="Sneakers">
+                    <div class="product-card-body">
+                        <span class="badge badge-bestseller">Best Seller</span>
+                        <h4 class="product-name"><a href="#product-spotlight">Sneakers</a></h4>
+                        <div class="product-price-row">
+                            <p class="product-price">520 EGP</p>
+                            <button class="btn btn-outline-primary btn-sm">Add to Cart</button>
+                        </div>
+                    </div>
+                </article>
+                <article class="product-card">
+                    <img src="https://images.unsplash.com/photo-1547949003-9792a18a2601?auto=format&fit=crop&w=800&q=80" alt="Leather Backpack">
+                    <div class="product-card-body">
+                        <span class="badge badge-sale">Sale -20%</span>
+                        <h4 class="product-name"><a href="#backpack-spotlight">Leather Backpack</a></h4>
+                        <div class="product-price-row">
+                            <p class="product-price">750 EGP</p>
+                            <button class="btn btn-outline-primary btn-sm">Add to Cart</button>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+
+        <div id="home-living" class="category-section mb-5">
+            <h3 class="section-title">Home &amp; Living</h3>
+            <div class="product-grid">
+                <article class="product-card">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHnoY6_Tpe1AJm1iP0JzcAgCDngwuGXp25WLLawmDACw&s=10" alt="Mug Set">
+                    <div class="product-card-body">
+                        <span class="badge badge-new">New</span>
+                        <h4 class="product-name"><a href="#mug-spotlight">Mug Set</a></h4>
+                        <div class="product-price-row">
+                            <p class="product-price">220 EGP</p>
+                            <button class="btn btn-outline-primary btn-sm">Add to Cart</button>
+                        </div>
+                    </div>
+                </article>
+                <article class="product-card">
+                    <img src="https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcR40eDtpKiwA-xe2QLJ9PsWiIn_f5SanFFv6IOQsov6jZmII-_raNeIu3-yMS4HvpONKO0qp_cVpIoHY9GcacVE2nm-CTNyflrpw5rgXMQanxm2QUBz9LE9&usqp=CAc" alt="Throw Blanket">
+                    <div class="product-card-body">
+                        <span class="badge badge-bestseller">Best Seller</span>
+                        <h4 class="product-name"><a href="#blanket-spotlight">Throw Blanket</a></h4>
+                        <div class="product-price-row">
+                            <p class="product-price">340 EGP</p>
+                            <button class="btn btn-outline-primary btn-sm">Add to Cart</button>
+                        </div>
+                    </div>
+                </article>
+                <article class="product-card">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQkL9oQaWeSKRSamRo_0C6-TI4sCI5l7g-vUpk0ll0EHQ&s=10" alt="Candle Trio">
+                    <div class="product-card-body">
+                        <span class="badge badge-sale">Sale -20%</span>
+                        <h4 class="product-name"><a href="#product-spotlight">Candle Trio</a></h4>
+                        <div class="product-price-row">
+                            <p class="product-price">180 EGP</p>
+                            <button class="btn btn-outline-primary btn-sm">Add to Cart</button>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+
+        <div id="accessories" class="category-section mb-5">
+            <div class="d-flex justify-content-between align-items-center mb-3">
+                <h3 class="section-title mb-0">Accessories</h3>
+                <a href="#product-spotlight" class="text-primary fw-semibold text-decoration-none">See spotlight</a>
+            </div>
+            <div class="product-grid">
+                <article class="product-card">
+                    <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=800&q=80" alt="Minimal Watch">
+                    <div class="product-card-body">
+                        <span class="badge badge-new">New</span>
+                        <h4 class="product-name"><a href="#watch-spotlight">Minimal Watch</a></h4>
+                        <p class="text-muted small mb-2">A clean, everyday essential with a refined look.</p>
+                        <div class="product-price-row">
+                            <p class="product-price">280 EGP</p>
+                            <button class="btn btn-outline-primary btn-sm">Add to Cart</button>
+                        </div>
+                    </div>
+                </article>
+                <article class="product-card">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlU1T5_36NBUaZjFqKdE9VywQhUprm2EFGL901kVdIutLVBMxXH1qMiH6L&s=10" alt="Sunglasses">
+                    <div class="product-card-body">
+                        <span class="badge badge-bestseller">Best Seller</span>
+                        <h4 class="product-name"><a href="#product-spotlight">Sun Glasses</a></h4>
+                        <p class="text-muted small mb-2">Protect your eyes in style.</p>
+                        <div class="product-price-row">
+                            <p class="product-price">180 EGP</p>
+                            <button class="btn btn-outline-primary btn-sm">Add to Cart</button>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+
+        <div id="sale" class="category-section mb-5">
+            <div class="d-flex justify-content-between align-items-center mb-3">
+                <h3 class="section-title mb-0">Sale</h3>
+                <span class="badge badge-sale">Limited time deals</span>
+            </div>
+            <div class="product-grid">
+                <article class="product-card">
+                    <img src="https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?auto=format&fit=crop&w=800&q=80" alt="Portable Speaker">
+                    <div class="product-card-body">
+                        <span class="badge badge-sale">Sale -20%</span>
+                        <h4 class="product-name"><a href="#speaker-spotlight">Portable Speaker</a></h4>
+                        <p class="text-muted small mb-2">Portable sound at a more affordable price.</p>
+                        <div class="product-price-row">
+                            <p class="product-price">380 EGP</p>
+                            <button class="btn btn-outline-primary btn-sm">Add to Cart</button>
+                        </div>
+                    </div>
+                </article>
+                <article class="product-card">
+                    <img src="https://images.unsplash.com/photo-1547949003-9792a18a2601?auto=format&fit=crop&w=800&q=80" alt="Leather Backpack">
+                    <div class="product-card-body">
+                        <span class="badge badge-sale">Sale -20%</span>
+                        <h4 class="product-name"><a href="#backpack-spotlight">Leather Backpack</a></h4>
+                        <p class="text-muted small mb-2">A practical everyday bag with a fresh discount.</p>
+                        <div class="product-price-row">
+                            <p class="product-price">750 EGP</p>
+                            <button class="btn btn-outline-primary btn-sm">Add to Cart</button>
+                        </div>
+                    </div>
+                </article>
+                <article class="product-card">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQkL9oQaWeSKRSamRo_0C6-TI4sCI5l7g-vUpk0ll0EHQ&s=10" alt="Candle Trio">
+                    <div class="product-card-body">
+                        <span class="badge badge-sale">Sale -20%</span>
+                        <h4 class="product-name"><a href="#product-spotlight">Candle Trio</a></h4>
+                        <p class="text-muted small mb-2">Warm, stylish accents at a reduced price.</p>
+                        <div class="product-price-row">
+                            <p class="product-price">180 EGP</p>
+                            <button class="btn btn-outline-primary btn-sm">Add to Cart</button>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section id="product-spotlight" class="container my-5">
+        <h2 class="text-center mb-4">Product Spotlight</h2>
+        <div class="spotlight-grid">
+            <article id="headphones-spotlight" class="spotlight-card">
+                <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=1000&q=80" alt="Wireless Headphones">
+                <div class="spotlight-content">
+                    <h3>Wireless Headphones</h3>
+                    <p>Soft over-ear cushions and a battery that lasts all day. Designed for comfort, travel, and focused listening at home or on the move.</p>
+                    <div class="spotlight-actions">
+                        <p class="spotlight-price">450 EGP</p>
+                        <button class="btn btn-outline-primary btn-sm">Add to Cart</button>
+                    </div>
+                </div>
+            </article>
+            <article id="backpack-spotlight" class="spotlight-card">
+                <img src="https://images.unsplash.com/photo-1547949003-9792a18a2601?auto=format&fit=crop&w=1000&q=80" alt="Leather Backpack">
+                <div class="spotlight-content">
+                    <h3>Leather Backpack</h3>
+                    <p>A roomy compartment and a padded laptop sleeve make this bag perfect for daily commutes, study sessions, and weekend trips.</p>
+                    <div class="spotlight-actions">
+                        <p class="spotlight-price">750 EGP</p>
+                        <button class="btn btn-outline-primary btn-sm">Add to Cart</button>
+                    </div>
+                </div>
+            </article>
+            <article id="jacket-spotlight" class="spotlight-card">
+                <img src="https://se.benetton.com/cdn/shop/files/XEKQP5mQRs-vTkGF3HZfKA.jpg?v=1780672242&width=2496" alt="Denim Jacket">
+                <div class="spotlight-content">
+                    <h3>Denim Jacket</h3>
+                    <p>Made with a comfortable fit and timeless styling, this jacket works for casual outings, layering, and everyday wear.</p>
+                    <div class="spotlight-actions">
+                        <p class="spotlight-price">600 EGP</p>
+                        <button class="btn btn-outline-primary btn-sm">Add to Cart</button>
+                    </div>
+                </div>
+            </article>
+            <article id="watch-spotlight" class="spotlight-card">
+                <img src="https://images.unsplash.com/photo-1546868871-7041f2a55e12?auto=format&fit=crop&w=1000&q=80" alt="Smart Watch">
+                <div class="spotlight-content">
+                    <h3>Smart Watch</h3>
+                    <p>Track your fitness, get reminders, and stay connected in a sleek design made for everyday life.</p>
+                    <div class="spotlight-actions">
+                        <p class="spotlight-price">950 EGP</p>
+                        <button class="btn btn-outline-primary btn-sm">Add to Cart</button>
+                    </div>
+                </div>
+            </article>
+            <article id="speaker-spotlight" class="spotlight-card">
+                <img src="https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?auto=format&fit=crop&w=1000&q=80" alt="Portable Speaker">
+                <div class="spotlight-content">
+                    <h3>Portable Speaker</h3>
+                    <p>Bring rich sound with you anywhere, with crisp audio and a compact design for travel and gatherings.</p>
+                    <div class="spotlight-actions">
+                        <p class="spotlight-price">380 EGP</p>
+                        <button class="btn btn-outline-primary btn-sm">Add to Cart</button>
+                    </div>
+                </div>
+            </article>
+            <article id="mug-spotlight" class="spotlight-card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHnoY6_Tpe1AJm1iP0JzcAgCDngwuGXp25WLLawmDACw&s=10" alt="Mug Set">
+                <div class="spotlight-content">
+                    <h3>Mug Set</h3>
+                    <p>Elegant ceramic mugs that bring a warm, stylish touch to your kitchen or office setup.</p>
+                    <div class="spotlight-actions">
+                        <p class="spotlight-price">220 EGP</p>
+                        <button class="btn btn-outline-primary btn-sm">Add to Cart</button>
+                    </div>
+                </div>
+            </article>
+            <article id="blanket-spotlight" class="spotlight-card">
+                <img src="https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcR40eDtpKiwA-xe2QLJ9PsWiIn_f5SanFFv6IOQsov6jZmII-_raNeIu3-yMS4HvpONKO0qp_cVpIoHY9GcacVE2nm-CTNyflrpw5rgXMQanxm2QUBz9LE9&usqp=CAc" alt="Throw Blanket">
+                <div class="spotlight-content">
+                    <h3>Throw Blanket</h3>
+                    <p>Soft, breathable, and cozy, this blanket adds comfort to your living room or bedroom in seconds.</p>
+                    <div class="spotlight-actions">
+                        <p class="spotlight-price">340 EGP</p>
+                        <button class="btn btn-outline-primary btn-sm">Add to Cart</button>
+                    </div>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <section id="about" class="container my-5">
+        <div class="row align-items-center g-4">
+            <div class="col-lg-6">
+                <h2 class="mb-3">About CubMart</h2>
+                <p class="text-muted lead">CubMart is a friendly online shop built for everyday essentials, modern style, and thoughtful finds that make daily life easier.</p>
+                <p class="text-muted">We believe shopping should feel simple, reliable, and enjoyable — whether you are picking up a new gadget, refreshing your wardrobe, or discovering something cozy for your space.</p>
+            </div>
+            <div class="col-lg-6">
+                <div class="about-card p-4 rounded-4">
+                    <h3 class="fw-bold mb-3">What makes us different</h3>
+                    <ul class="mb-0 ps-3 text-muted">
+                        <li>Curated products across fashion, tech, and home essentials</li>
+                        <li>Fast delivery and dependable support</li>
+                        <li>Deals and best sellers updated regularly</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="reviews" class="container my-5">
+        <h2 class="text-center mb-4">Customer Reviews</h2>
+        <div class="row">
+            <div class="col-md-4 mb-3">
+                <div class="card p-3">
+                    <p class="review-stars mb-1">★★★★★</p>
+                    <p class="mb-2">"The shipping speed was very fast. My items arrived safely in just 2 days!"</p>
+                    <p class="text-muted">Omar</p>
+                </div>
+            </div>
+            <div class="col-md-4 mb-3">
+                <div class="card p-3">
+                    <p class="review-stars mb-1">★★★★★</p>
+                    <p class="mb-2">"The Graphic T-shirts are high quality. The fabric feels great and fits perfectly."</p>
+                    <p class="text-muted">Hana</p>
+                </div>
+            </div>
+            <div class="col-md-4 mb-3">
+                <div class="card p-3">
+                    <p class="review-stars mb-1">★★★★☆</p>
+                    <p class="mb-2">"Very easy website to navigate. Finding the products in different categories was simple."</p>
+                    <p class="text-muted">Youssef</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="container my-5" style="max-width: 700px;">
+        <h2 class="text-center mb-4">Contact Us</h2>
+        <form class="bg-light p-4 rounded border contact-form">
+            <fieldset class="border rounded p-3">
+                <legend class="fw-semibold px-2">Stay in touch</legend>
+                <div class="mb-3">
+                    <label for="contactName" class="form-label fw-semibold">Full Name</label>
+                    <input type="text" class="form-control" id="contactName" placeholder="Enter your full name" required>
+                </div>
+                <div class="mb-3">
+                    <label for="contactEmail" class="form-label fw-semibold">Email Address</label>
+                    <input type="email" class="form-control" id="contactEmail" placeholder="name@example.com" required>
+                </div>
+                <div class="mb-3">
+                    <label for="contactMessage" class="form-label fw-semibold">Message</label>
+                    <textarea class="form-control" id="contactMessage" rows="4" placeholder="Write your message here" required></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary w-100">Send Message</button>
+            </fieldset>
+        </form>
+    </section>
+
+    <section class="container my-5" style="max-width: 700px;">
+        <div class="bg-primary text-white p-4 rounded-4 text-center">
+            <h3 class="mb-2">Join Our Newsletter</h3>
+            <p class="mb-3">Get special offers and new arrivals in your inbox.</p>
+            <div class="d-flex flex-column flex-sm-row gap-2 justify-content-center">
+                <input type="email" class="form-control" placeholder="Your email" style="max-width: 280px;">
+                <button class="btn btn-light text-primary">Subscribe</button>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-dark text-white pt-4 pb-2 mt-5">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-md-3">
+                    <h5 class="text-primary fw-bold">CubMart</h5>
+                    <p class="text-muted small">A friendly little store for everyday things.</p>
+                </div>
+                <div class="col-md-3">
+                    <h6 class="text-light fw-bold">Quick Links</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="#top" class="text-muted text-decoration-none small">Home</a></li>
+                        <li><a href="#catalog" class="text-muted text-decoration-none small">Shop</a></li>
+                        <li><a href="#about" class="text-muted text-decoration-none small">About</a></li>
+                        <li><a href="#contact" class="text-muted text-decoration-none small">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-3">
+                    <h6 class="text-light fw-bold">Categories</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="#electronics" class="text-muted text-decoration-none small">Electronics</a></li>
+                        <li><a href="#fashion" class="text-muted text-decoration-none small">Fashion</a></li>
+                        <li><a href="#home-living" class="text-muted text-decoration-none small">Home &amp; Living</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-3">
+                    <h6 class="text-light fw-bold">Get In Touch</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="mailto:hello@cubmart.example" class="text-muted text-decoration-none small">hello@cubmart.example</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-top border-secondary pt-2 text-center mt-3">
+                <p class="text-muted small mb-0">&copy; 2026 CubMart. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
