@@ -11,4 +11,4 @@ A web development graduation project featuring a responsive storefront UI and an
 - Open `task2/index.html` in a browser to run the interactive ordering prompts.
 
 ## AI Usage Note
-AI was used partially—mainly for DOM interactions and Bootstrap pieces—to quickly get the parts needed rather than looking everything up manually.
+AI was used partially—mainly for DOM interactions and Bootstrap pieces.
